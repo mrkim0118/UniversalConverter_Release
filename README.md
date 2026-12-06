@@ -84,30 +84,6 @@ Sample rate, audio bitrate and resolution apply to every format.
 - Variable fonts keep TrueType outlines when saved as OTF so that no axis is lost.
 - HEIC has no transparency; transparent areas are filled with the chosen background colour.
 
-## Build from Source
-
-You need the .NET 10 SDK and, to build the installer, [Inno Setup 6](https://jrsoftware.org/isdl.php).
-
-### Build
-
-```powershell
-dotnet build Converters.sln
-```
-
-### Test
-
-```powershell
-dotnet test Tests/ConverterTests
-```
-
-### Release
-
-```powershell
-UniversalConverter\build_release.bat
-```
-
-`build_release.bat` publishes the app to `UniversalConverter/publish/win-x64` and, when Inno Setup is installed, writes the installer to `UniversalConverter/installer`.
-
 ## Project Layout
 
 | Path | Contents |

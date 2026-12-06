@@ -84,30 +84,6 @@
 - 가변 폰트는 축을 잃지 않도록 OTF로 저장해도 TrueType 윤곽을 유지합니다.
 - HEIC에는 투명도가 없어, 투명한 부분은 고른 배경색으로 채웁니다.
 
-## 소스에서 빌드
-
-.NET 10 SDK와, 설치 파일을 만들 때는 [Inno Setup 6](https://jrsoftware.org/isdl.php)이 필요합니다.
-
-### 빌드
-
-```powershell
-dotnet build Converters.sln
-```
-
-### 테스트
-
-```powershell
-dotnet test Tests/ConverterTests
-```
-
-### 배포
-
-```powershell
-UniversalConverter\build_release.bat
-```
-
-`build_release.bat`는 `UniversalConverter/publish/win-x64`에 실행 파일을 만들고, Inno Setup이 있으면 `UniversalConverter/installer`에 설치 파일을 만듭니다.
-
 ## 프로젝트 구조
 
 | 경로 | 내용 |
